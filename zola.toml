@@ -1,6 +1,6 @@
 base_url = "https://padgeo.dev"
 title = "Patrick Geoghegan — Portfolio"
-description = "Software developer portfolio."
+description = "Portfolio of Patrick Geoghegan, a developer working in Rust, C# and XR."
 default_language = "en"
 
 compile_sass = true
@@ -16,8 +16,8 @@ theme = "catppuccin-mocha"
 
 [extra]
 name = "Patrick Geoghegan"
-role = "Software Developer"
-tagline = "I build fast, reliable software — mostly in Rust."
+role = "Senior Unity Developer · Rust · C# · XR"
+tagline = "I build immersive XR applications in C# and Unity, and fast, reliable tools in Rust."
 location = "Córdoba, Spain"
 
 # Shown in the Contact section and footer. Remove any you don't want.
@@ -27,4 +27,4 @@ links = [
   { label = "Email", url = "mailto:contact@padgeo.dev" },
 ]
 
-skills = ["Rust", "TypeScript", "SQL", "Linux", "Docker", "Git"]
+skills = ["Rust", "Tokio", "C#", "Unity", "C++", "XR (AR/VR)", "Real-time rendering", "Qdrant", "Azure OpenAI", "Docker"]
