@@ -1,7 +1,7 @@
 +++
 title = "Example Project"
 description = "One-line summary of what it does and why it matters."
-weight = 2
+weight = 3
 
 [extra]
 tags = ["Rust", "CLI"]

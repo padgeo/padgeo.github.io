@@ -1,5 +1,5 @@
 base_url = "https://padgeo.dev"
-title = "Your Name — Portfolio"
+title = "Patrick Geoghegan — Portfolio"
 description = "Software developer portfolio."
 default_language = "en"
 
@@ -15,16 +15,16 @@ smart_punctuation = true
 theme = "catppuccin-mocha"
 
 [extra]
-name = "Your Name"
+name = "Patrick Geoghegan"
 role = "Software Developer"
 tagline = "I build fast, reliable software — mostly in Rust."
-location = "Somewhere, Earth"
+location = "Córdoba, Spain"
 
 # Shown in the Contact section and footer. Remove any you don't want.
 links = [
   { label = "GitHub", url = "https://github.com/padgeo" },
   { label = "LinkedIn", url = "https://www.linkedin.com/in/your-handle" },
-  { label = "Email", url = "mailto:hello@example.com" },
+  { label = "Email", url = "mailto:contact@padgeo.dev" },
 ]
 
 skills = ["Rust", "TypeScript", "SQL", "Linux", "Docker", "Git"]
