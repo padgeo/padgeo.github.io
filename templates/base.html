@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="{{ config.default_language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ config.title }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}{{ config.description }}{% endblock %}">
+  <link rel="stylesheet" href="{{ get_url(path='style.css', cachebust=true) }}">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap">
+      <a class="brand" href="{{ config.base_url }}/">{{ config.extra.name }}</a>
+      <ul>
+        <li><a href="{{ config.base_url }}/#about">About</a></li>
+        <li><a href="{{ config.base_url }}/projects/">Projects</a></li>
+        <li><a href="{{ config.base_url }}/#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© {{ now() | date(format="%Y") }} {{ config.extra.name }} · Built with Rust & <a href="https://www.getzola.org">Zola</a></p>
+  </footer>
+</body>
+</html>

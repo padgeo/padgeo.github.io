@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">{{ config.extra.role }}</p>
+  <h1>Hi, I'm {{ config.extra.name }}.</h1>
+  <p class="lead">{{ config.extra.tagline }}</p>
+  <p class="cta">
+    <a class="button" href="{{ config.base_url }}/projects/">See my work</a>
+    <a class="button ghost" href="#contact">Get in touch</a>
+  </p>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  {{ section.content | safe }}
+  {% if config.extra.skills %}
+  <ul class="tags">
+    {% for skill in config.extra.skills %}<li>{{ skill }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+</section>
+
+{% set projects = get_section(path="projects/_index.md") %}
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    {% for page in projects.pages %}{% if loop.index <= 4 %}
+      {% include "partials/card.html" %}
+    {% endif %}{% endfor %}
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>The best way to reach me:</p>
+  <ul class="links">
+    {% for link in config.extra.links %}
+      <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}

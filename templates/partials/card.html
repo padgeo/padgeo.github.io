@@ -1,0 +1,13 @@
+<article class="card">
+  <h3><a href="{{ page.permalink }}">{{ page.title }}</a></h3>
+  {% if page.description %}<p>{{ page.description }}</p>{% endif %}
+  {% if page.extra.tags %}
+  <ul class="tags">
+    {% for tag in page.extra.tags %}<li>{{ tag }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+  <p class="card-links">
+    {% if page.extra.link %}<a href="{{ page.extra.link }}">Live ↗</a>{% endif %}
+    {% if page.extra.repo %}<a href="{{ page.extra.repo }}">Source ↗</a>{% endif %}
+  </p>
+</article>

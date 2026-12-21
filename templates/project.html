@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} · {{ config.extra.name }}{% endblock %}
+{% block description %}{{ page.description | default(value=config.description) }}{% endblock %}
+
+{% block content %}
+<article class="prose">
+  <p><a href="{{ config.base_url }}/projects/">← All projects</a></p>
+  <h1>{{ page.title }}</h1>
+  {% if page.extra.tags %}
+  <ul class="tags">
+    {% for tag in page.extra.tags %}<li>{{ tag }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+  <p class="card-links">
+    {% if page.extra.link %}<a href="{{ page.extra.link }}">Live ↗</a>{% endif %}
+    {% if page.extra.repo %}<a href="{{ page.extra.repo }}">Source ↗</a>{% endif %}
+  </p>
+  {{ page.content | safe }}
+</article>
+{% endblock %}

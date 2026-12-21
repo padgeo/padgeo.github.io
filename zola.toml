@@ -1,0 +1,30 @@
+base_url = "https://padgeo.dev"
+title = "Your Name — Portfolio"
+description = "Software developer portfolio."
+default_language = "en"
+
+compile_sass = true
+minify_html = true
+build_search_index = false
+generate_feeds = false
+
+[markdown]
+smart_punctuation = true
+
+[markdown.highlighting]
+theme = "catppuccin-mocha"
+
+[extra]
+name = "Your Name"
+role = "Software Developer"
+tagline = "I build fast, reliable software — mostly in Rust."
+location = "Somewhere, Earth"
+
+# Shown in the Contact section and footer. Remove any you don't want.
+links = [
+  { label = "GitHub", url = "https://github.com/padgeo" },
+  { label = "LinkedIn", url = "https://www.linkedin.com/in/your-handle" },
+  { label = "Email", url = "mailto:hello@example.com" },
+]
+
+skills = ["Rust", "TypeScript", "SQL", "Linux", "Docker", "Git"]
