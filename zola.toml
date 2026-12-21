@@ -23,7 +23,7 @@ location = "Córdoba, Spain"
 # Shown in the Contact section and footer. Remove any you don't want.
 links = [
   { label = "GitHub", url = "https://github.com/padgeo" },
-  { label = "LinkedIn", url = "https://www.linkedin.com/in/your-handle" },
+  { label = "LinkedIn", url = "https://www.linkedin.com/in/patrick-geoghegan-233153145/" },
   { label = "Email", url = "mailto:contact@padgeo.dev" },
 ]
 
