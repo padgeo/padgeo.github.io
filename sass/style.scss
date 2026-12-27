@@ -161,6 +161,16 @@ main section:last-child { border-bottom: 0; }
     font-size: 0.9rem;
   }
   code { font-family: ui-monospace, "JetBrains Mono", Menlo, monospace; }
+
+  figure { margin: 2rem 0; }
+  figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+  }
+  figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 0.5rem; }
 }
 
 // Footer
