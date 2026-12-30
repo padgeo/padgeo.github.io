@@ -4,6 +4,7 @@ description = "A static portfolio site generated with Zola and deployed to GitHu
 weight = 3
 
 [extra]
+image = "preview.jpg"
 tags = ["Rust", "Zola", "Sass"]
 repo = "https://github.com/padgeo/padgeo.github.io"
 link = "https://padgeo.dev"

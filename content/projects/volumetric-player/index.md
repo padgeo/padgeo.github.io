@@ -4,6 +4,7 @@ description = "3D video in the browser: a mesh that changes every frame with vid
 weight = 2
 
 [extra]
+image = "preview.jpg"
 tags = ["Rust", "WebAssembly", "WebGPU", "WebCodecs", "glTF"]
 repo = "https://github.com/padgeo/volumetric-player"
 link = "https://padgeo.dev/volumetric-player/"

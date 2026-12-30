@@ -4,6 +4,7 @@ description = "Ask machinery manuals questions in plain language, from a CLI or 
 weight = 1
 
 [extra]
+image = "preview.jpg"
 tags = ["Rust", "RAG", "Axum", "Qdrant", "Azure OpenAI", "llama.cpp"]
 repo = "https://github.com/padgeo/machinery-doc-query"
 +++

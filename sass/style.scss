@@ -133,8 +133,24 @@ main section:last-child { border-bottom: 0; }
   transition: border-color 0.15s, transform 0.15s;
 
   &:hover { border-color: var(--accent); transform: translateY(-2px); }
+  &:has(.card-image) { overflow: hidden; }
   h3 a { color: var(--text); text-decoration: none; }
   p { color: var(--muted); margin: 0.25rem 0; }
+}
+
+.card-image {
+  display: block;
+  margin: -1.25rem -1.35rem 1rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+  }
 }
 
 .card-links { display: flex; gap: 1rem; font-size: 0.9rem; font-weight: 500; }

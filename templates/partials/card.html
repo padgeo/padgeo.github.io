@@ -1,4 +1,9 @@
 <article class="card">
+  {% if page.extra.image %}
+  <a class="card-image" href="{{ page.permalink }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ page.permalink }}{{ page.extra.image }}" alt="" width="800" height="400" loading="lazy">
+  </a>
+  {% endif %}
   <h3><a href="{{ page.permalink }}">{{ page.title }}</a></h3>
   {% if page.description %}<p>{{ page.description }}</p>{% endif %}
   {% if page.extra.tags %}
