@@ -1,7 +1,7 @@
 +++
 title = "This Portfolio"
 description = "A static portfolio site generated with Zola and deployed to GitHub Pages."
-weight = 2
+weight = 3
 
 [extra]
 tags = ["Rust", "Zola", "Sass"]

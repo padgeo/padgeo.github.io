@@ -162,6 +162,22 @@ main section:last-child { border-bottom: 0; }
   }
   code { font-family: ui-monospace, "JetBrains Mono", Menlo, monospace; }
 
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    margin: 1.5rem 0;
+    display: block;
+    overflow-x: auto;
+  }
+  th, td {
+    text-align: left;
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th { color: var(--muted); font-weight: 600; }
+
   figure { margin: 2rem 0; }
   figure img {
     display: block;
